@@ -26,5 +26,23 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
  1. Dans la barre de recherche, chercher "Python" (éditeur : Microsoft)
  1. Clique sur "Installer"
 
-Création d'un coup GITHUB
+# Création d'un compte GITHUB
+
+Créer un compte GitHub
+ 1. Aller sur le site GitHub : https://github.com/
+ 1. Cliquer sur Sign up
+ 1. Remplir le formulaire d’inscription
+
+Username : Choisis un nom d’utilisateur unique (ex : tonpseudo)
+Email address : Entre ton adresse email valide
+Password : Choisis un mot de passe sécurisé
+
+ 1. Vérification
+ 1. Choisir un plan, tu peux choisir le plan gratuit (Free) qui suffit pour la plupart des utilisateurs
+ 1. Confirmer ton email
+
+
+
+
+
  
