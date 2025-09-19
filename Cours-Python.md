@@ -28,7 +28,7 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
 
 # Création d'un compte GITHUB
 
-Créer un compte GitHub
+ - Créer un compte GitHub
  1. Aller sur le site GitHub : https://github.com/
  1. Cliquer sur Sign up
  1. Remplir le formulaire d’inscription
