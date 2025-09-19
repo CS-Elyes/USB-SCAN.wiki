@@ -40,6 +40,8 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
  1. Choisir un plan, tu peux choisir le plan gratuit (Free) qui suffit pour la plupart des utilisateurs
  1. Confirmer ton email
 
+# Exemples de programmes
+ 1. Voir onglet code `USB-SCAN.py`
 
 
 
