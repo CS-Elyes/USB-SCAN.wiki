@@ -32,12 +32,9 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
  1. Aller sur le site GitHub : https://github.com/
  1. Cliquer sur Sign up
  1. Remplir le formulaire d’inscription
-
-Username : Choisis un nom d’utilisateur unique (ex : tonpseudo)
-
-Email address : Entre ton adresse email valide
-
-Password : Choisis un mot de passe sécurisé
+ 1. Username : Choisis un nom d’utilisateur unique (ex : tonpseudo)
+ 1. Email address : Entre ton adresse email valide
+ 1. Password : Choisis un mot de passe sécurisé
 
  1. Vérification
  1. Choisir un plan, tu peux choisir le plan gratuit (Free) qui suffit pour la plupart des utilisateurs
