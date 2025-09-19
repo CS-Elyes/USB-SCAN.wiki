@@ -34,7 +34,9 @@ Créer un compte GitHub
  1. Remplir le formulaire d’inscription
 
 Username : Choisis un nom d’utilisateur unique (ex : tonpseudo)
+
 Email address : Entre ton adresse email valide
+
 Password : Choisis un mot de passe sécurisé
 
  1. Vérification
