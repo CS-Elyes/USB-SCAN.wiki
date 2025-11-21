@@ -44,7 +44,7 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
  1. Voir onglet code `USB-SCAN.py`
 
 # Mémento Python 3
- 1. [https://fr.scribd.com/document/440971210/Memento-Python-3  Mémento Python 3]
+ 1. [Mémento Python 3](https://fr.scribd.com/document/440971210/Memento-Python-3)
 
 
 
