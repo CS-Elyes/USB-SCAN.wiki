@@ -1,1 +1,0 @@
-https://fr.scribd.com/document/440971210/Memento-Python-3
